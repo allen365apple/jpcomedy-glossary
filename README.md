@@ -1,10 +1,11 @@
+<!--
+最後更新：2026-12-15 14:38（台北時間）
+誰幫忙的：ChatGPT Codex（gpt-6.1-sol；Codex 桌面版）
+修改摘要：在 glossary.json 補入 Shinmi 及森本現行藝名。
+-->
+
 # JPComedy 共用漫才詞庫
 
-<!--
-最後更新：2026-12-02 01:16（台北時間）
-誰幫忙的：ChatGPT Codex（GPT-6；Codex 桌面版）
-修改摘要：在 glossary.json 補入 over-spec、兩位成員與 M-1 賽事詞。
--->
 
 這裡保存日本漫才、藝人組合、節目和術語的固定繁中譯名，供 [JPComedy 翻譯工具](https://github.com/allen365apple/owarai-grillmaster) 使用。
 
